@@ -1,0 +1,13 @@
+button {
+  background-color: #1abc9c;
+  width: fit-content;
+  padding: 15px;
+  border-radius: 10px;
+  border-color: transparent;
+}
+
+input {
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+}

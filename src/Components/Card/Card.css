@@ -1,0 +1,11 @@
+.cardoverflow{
+    position: absolute;
+    inset: 0;
+    background-color: #1abc9ce1;
+    transform: translateY(100%);
+    transition: transform 500ms ease;
+}
+
+.cardimg:hover .cardoverflow{
+    transform: translateY(0);
+}
